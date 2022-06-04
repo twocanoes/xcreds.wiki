@@ -1,7 +1,7 @@
 # Testing XCreds #
 
 example mobile config [here](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/xcreds.mobileconfig).
-
+builds [here](https://github.com/twocanoes/xcreds/releases/tag/prebeta)
 
 1. In azure, create an app registration, give it a name and a redirect URI of type Mobile with a value of "xcreds://auth/" and select Register. Do not forget the trailing slash in the redirect URI.
 
