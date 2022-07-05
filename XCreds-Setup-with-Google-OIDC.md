@@ -1,6 +1,8 @@
 
 To use XCreds with Google as the OIDC provider:
 
+1. Makes sure you use build 1276 or later of XCreds.
+
 1. Create a project or select an existing project in the google cloud console.
 
 2. go to API & Services-> Credentials. Add an OAuth CLient ID by clicking Create Credentials->OAuth Client ID
