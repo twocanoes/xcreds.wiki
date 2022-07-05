@@ -1,4 +1,4 @@
-# Testing XCreds #
+# XCreds Setup with Azure OIDC #
 
 example mobile config [here](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/xcreds.mobileconfig).
 builds [here](https://github.com/twocanoes/xcreds/releases/tag/prebeta)
