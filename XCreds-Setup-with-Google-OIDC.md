@@ -9,7 +9,9 @@ To use XCreds with Google as the OIDC provider:
 3. Select the Web Application and the following details:
 
 Application Type: Web Application
+
 Name: XCreds
+
 Redirect URL: https://127.0.0.1/xcreds
 
 ![](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/wiki/google-oidc/2add%20details.jpg)
