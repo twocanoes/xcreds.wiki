@@ -5,7 +5,25 @@ To use XCreds with Google as the OIDC provider:
 
 1. Create a project or select an existing project in the google cloud console.
 
-2. go to API & Services-> Credentials. Add an OAuth CLient ID by clicking Create Credentials->OAuth Client ID
+2. go to API & Services-> Credentials. 
+
+2. Create a consent screen by clicking the Configure Consent Screen:
+
+![consent screen](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/wiki/google-oidc/9initialconsent.jpg)
+
+2. Select User Type as Internal (or as appropriate for your organization):
+
+![User Type](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/wiki/google-oidc/8initialconsent.jpg)
+
+2. Fill out the App information with your organization appropriate info:
+
+![app info](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/wiki/google-oidc/7consent.jpg)
+
+3. Leave Scopes empty:
+
+![scopes](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/wiki/google-oidc/6scopes.jpg)
+
+4. Go to the credential section and add an OAuth Client ID by clicking Create Credentials->OAuth Client ID
 
 ![](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/wiki/google-oidc/1create%20clientid.jpg)
 
