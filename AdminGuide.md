@@ -24,10 +24,10 @@ A sample configuration profile is [available to download](https://github.com/two
 
 
 ## Azure Setup
-See the [wiki](https://github.com/twocanoes/xcreds/wiki) for Azure setup instructions
+See the [wiki](https://github.com/twocanoes/xcreds/wiki/XCreds-Setup-with-Azure-OIDC) for Azure setup instructions
 
 ## Google Cloud Setup
-See the [wiki](https://github.com/twocanoes/xcreds/wiki) for Google setup instructions
+See the [wiki](https://github.com/twocanoes/xcreds/wiki/XCreds-Setup-with-Google-OIDC) for Google setup instructions
 
 
 # Download
