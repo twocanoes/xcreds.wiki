@@ -138,7 +138,7 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 *LogFileName* (string): The name of the log file in ~/Library/Logs/. Default value: "xcreds.log"
 
 
-###loginWindowBackgroundImageURL ###
+### loginWindowBackgroundImageURL ###
 *loginWindowBackgroundImageURL* (string): url to an image to show in the background while logging in.Default value file:///System/Library/Desktop Pictures/Monterey Graphic.heic.
 
 ### shouldShowQuitMenu ###
