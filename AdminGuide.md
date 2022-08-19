@@ -79,6 +79,20 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 ### CreateAdminUser ###
 *CreateAdminUser* (bool):  When set to true and the user account is created, the user will be a local admin.
 
+### EnableFDE ###
+*EnableFDE* (bool): Enabled FDE enabled at first login on APFS disks.
+
+### EnableFDERecoveryKey ###
+*EnableFDERecoveryKey* (bool): Save the Personal Recovery Key (PRK) to disk for the MDM Escrow Service to collect
+
+### EnableFDERecoveryKeyPath ###
+*EnableFDERecoveryKeyPath* (bool): Specify a custom path for the recovery key
+
+### EnableFDERekey ###
+*EnableFDERekey* (string): Rotate the Personal Recovery Key (PRK)
+
+
+
 ### scopes ###
 *scopes* (string): Scopes tell the identify provider what information to return. Note that the values are provided with a single space between then. 
 
@@ -122,6 +136,10 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 
 ### LogFileName ###
 *LogFileName* (string): The name of the log file in ~/Library/Logs/. Default value: "xcreds.log"
+
+
+###loginWindowBackgroundImageURL ###
+*loginWindowBackgroundImageURL* (string): url to an image to show in the background while logging in.Default value file:///System/Library/Desktop Pictures/Monterey Graphic.heic.
 
 ### shouldShowQuitMenu ###
 *shouldShowQuitMenu* (bool): Show Quit in the menu item menu. Default value: true
