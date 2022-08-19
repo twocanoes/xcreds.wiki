@@ -76,6 +76,9 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 ### clientSecret ###
 *clientSecret* (string): Client Secret sometimes required by identity provider.
 
+### CreateAdminUser ###
+*CreateAdminUser* (bool):  When set to true and the user account is created, the user will be a local admin.
+
 ### scopes ###
 *scopes* (string): Scopes tell the identify provider what information to return. Note that the values are provided with a single space between then. 
 
