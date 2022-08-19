@@ -79,25 +79,34 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
     Note that Google does not support the offline_access scope and instead the preference "shouldSetGoogleAccessTypeToOffline" preference. Azure provides "unique_name" which is mapped to the local user account by using the prefix before "@" in unique_name and matching to the short name of a user account. Google provides "email" and is matched in the same way. 
     
 
-
+### redirectURI ###
 *redirectURI* (string): the URI passed back to the webview after successful authentication. Default value: "xcreds://auth/"
     
+### refreshRateHours ###
 *refreshRateHours* (string): The number of hours between checks. Default value: "3".
 
+### showDebug ###
 *showDebug* (bool): Show push notifications for authentication progress. Default value: false
 
+### verifyPassword ###
 *verifyPassword* (bool): When cloud password is changed and the local keychain password and local user account needs to be changed, a verification dialog can be shown to verify the password. Default value: true
 
+### LogFileName ###
 *LogFileName* (string): The name of the log file in ~/Library/Logs/. Default value: "xcreds.log"
 
+### shouldShowQuitMenu ###
 *shouldShowQuitMenu* (bool): Show Quit in the menu item menu. Default value: true
 
+### shouldShowAboutMenu ###
 *shouldShowAboutMenu* (bool): Show the About Menu item menu. Default value: true
 
+### shouldShowPreferencesOnStart ###
 *shouldShowPreferencesOnStart* (bool): Show Settings on start if none are defined. Default value: false
 
+### username ###
 *username* (bool): When a user uses cloud login, XCreds will try and figure out the local username based on the email or other data returned for the IdP. Use this value to force the local username for any cloud login. Provide only the shortname.
 
+### passwordChangeURL ###
 *passwordChangeURL* (string): Add a menu item for changing the password that will open this URL when the menu item is selected.
 
 
