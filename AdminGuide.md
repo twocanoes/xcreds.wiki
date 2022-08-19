@@ -73,6 +73,9 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 ### clientID ###
 *clientID* (string): The OIDC client id public identifier for the app.
 
+### clientSecret ###
+*clientSecret* (string): Client Secret sometimes required by identity provider.
+
 ### scopes ###
 *scopes* (string): Scopes tell the identify provider what information to return. Note that the values are provided with a single space between then. 
 
