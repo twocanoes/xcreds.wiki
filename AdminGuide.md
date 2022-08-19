@@ -67,8 +67,10 @@ To get started with XCreds, follow the instructions below. All resources are wit
 ## Preferences
 The easiest way configure is to use [Profile Creator](https://github.com/ProfileCreator/ProfileCreator) using the [supplied manifest](https://github.com/twocanoes/xcreds/releases). The following keys can then be set and managed:
 
+### discoveryURL ###
 *discoveryURL* (string): The discovery URL provided by your OIDC / Cloud provider. For google it is typically "https://accounts.google.com/.well-known/openid-configuration" and for Azure it is typically "https://login.microsoftonline.com/common/.well-known/openid-configuration"
 
+### scopes ###
 *scopes* (string): Scopes tell the identify provider what information to return. Note that the values are provided with a single space between then. 
 
     Provide the following values the follow IdPs:
