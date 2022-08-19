@@ -81,6 +81,24 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
     Note that Google does not support the offline_access scope and instead the preference "shouldSetGoogleAccessTypeToOffline" preference. Azure provides "unique_name" which is mapped to the local user account by using the prefix before "@" in unique_name and matching to the short name of a user account. Google provides "email" and is matched in the same way. 
     
 
+### shouldSetGoogleAccessTypeToOffline ###
+*shouldSetGoogleAccessTypeToOffline* (bool): When using Google IdP, a refresh token may need be requested in a non-standard way.
+
+### shouldShowConfigureWifiButton ###
+*shouldShowConfigureWifiButton* (bool): Show Configure WiFi button in XCreds Login.
+
+### shouldShowMacLoginButton ###
+*shouldShowMacLoginButton* (bool): Show the Mac Login Window button in XCreds Login.
+
+### shouldShowSupportStatus ###
+*shouldShowSupportStatus* (bool): Show message in XCreds Login reminding people to buy support.
+
+### shouldShowQuitMenu ###
+*shouldShowQuitMenu* (bool): Show Quit Menu Item in the menu.
+
+### shouldShowVersionInfo ###
+*shouldShowVersionInfo* (bool): Show the version number and build number in the lower left corner of XCreds Login.
+
 ### redirectURI ###
 *redirectURI* (string): the URI passed back to the webview after successful authentication. Default value: "xcreds://auth/"
     
