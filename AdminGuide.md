@@ -86,7 +86,7 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 *EnableFDERecoveryKey* (bool): Save the Personal Recovery Key (PRK) to disk for the MDM Escrow Service to collect
 
 ### EnableFDERecoveryKeyPath ###
-*EnableFDERecoveryKeyPath* (bool): Specify a custom path for the recovery key
+*EnableFDERecoveryKeyPath* (string): Specify a custom path for the recovery key
 
 ### EnableFDERekey ###
 *EnableFDERekey* (bool): Rotate the Personal Recovery Key (PRK)
