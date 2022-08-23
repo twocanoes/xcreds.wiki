@@ -134,10 +134,6 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 ### verifyPassword ###
 *verifyPassword* (bool): When cloud password is changed and the local keychain password and local user account needs to be changed, a verification dialog can be shown to verify the password. Default value: true
 
-### LogFileName ###
-*LogFileName* (string): The name of the log file in ~/Library/Logs/. Default value: "xcreds.log"
-
-
 ### loginWindowBackgroundImageURL ###
 *loginWindowBackgroundImageURL* (string): url to an image to show in the background while logging in.Default value file:///System/Library/Desktop Pictures/Monterey Graphic.heic.
 
