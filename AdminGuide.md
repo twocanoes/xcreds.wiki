@@ -126,7 +126,7 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 *redirectURI* (string): the URI passed back to the webview after successful authentication. Default value: "xcreds://auth/"
     
 ### refreshRateHours ###
-*refreshRateHours* (string): The number of hours between checks. Default value: "3".
+*refreshRateHours* (integer): The number of hours between checks. Default value: 3. Minimum value: 1. Max value: 168.
 
 ### showDebug ###
 *showDebug* (bool): Show push notifications for authentication progress. Default value: false
