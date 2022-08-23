@@ -89,7 +89,7 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 *EnableFDERecoveryKeyPath* (bool): Specify a custom path for the recovery key
 
 ### EnableFDERekey ###
-*EnableFDERekey* (string): Rotate the Personal Recovery Key (PRK)
+*EnableFDERekey* (bool): Rotate the Personal Recovery Key (PRK)
 
 
 
