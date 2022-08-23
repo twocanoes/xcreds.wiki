@@ -147,7 +147,7 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 *shouldShowPreferencesOnStart* (bool): Show Settings on start if none are defined. Default value: false
 
 ### username ###
-*username* (bool): When a user uses cloud login, XCreds will try and figure out the local username based on the email or other data returned for the IdP. Use this value to force the local username for any cloud login. Provide only the shortname.
+*username* (string): When a user uses cloud login, XCreds will try and figure out the local username based on the email or other data returned for the IdP. Use this value to force the local username for any cloud login. Provide only the shortname.
 
 ### passwordChangeURL ###
 *passwordChangeURL* (string): Add a menu item for changing the password that will open this URL when the menu item is selected.
