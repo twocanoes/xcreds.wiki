@@ -42,7 +42,7 @@ To get started with XCreds, follow the instructions below. All resources are wit
 
 1. Launch the app by double clicking on it. A new menu item will appear with chasing arrows. A web view will also appear since there are no xcreds tokens in the keychain. Authenticate with your cloud password. You will be prompted for your local password and your local password and keychain password will be updated if it is different from your cloud password.
 
-1. In order to activate XCreds Login, open terminal and run:
+1. XCreds Login is automatically activated when installed. The installer runs this command:
 
     `sudo /Applications/XCreds.app/Contents/Resources/xcreds_login.sh -i`
     
