@@ -91,8 +91,6 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 ### EnableFDERekey ###
 *EnableFDERekey* (bool): Rotate the Personal Recovery Key (PRK)
 
-
-
 ### scopes ###
 *scopes* (string): Scopes tell the identify provider what information to return. Note that the values are provided with a single space between then. 
 
@@ -151,6 +149,16 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 
 ### passwordChangeURL ###
 *passwordChangeURL* (string): Add a menu item for changing the password that will open this URL when the menu item is selected.
+
+### idpHostName ###
+*idpHostName* (string): hostname of the page that has the password field. When the user submits the form, XCreds will use idpHostName to identify a page it needs to look for the password field. The password value is identified by a html id defined by passwordElementID. If this value is not defined. XCreds will look for login.microsoftonline.com and accounts.google.com. This value is commonly set for other IdP's and for Azure environments that use ADFS.
+
+### passwordElementID ###
+*passwordElementID* (string): password element id of the html element that has the password. It is read by using javascript to get the value (for example, for azure, the javascript 'document.getElementById('i0118').value' is sent. If this default is not set, standard values for Azure and Google Cloud will be used. To find out this value, use a browser to inspect the source of the page that has the password on it. Find the id of the textfield that has the password. Fill in the password and then open the javascript console. Run:
+
+`document.getElementById('passwordID').value`
+
+changing "passwordID" to the correct element ID. If the value to you typed into the textfield is returned, this is the correct ID.
 
 
 ## Video
