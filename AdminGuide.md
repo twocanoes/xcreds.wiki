@@ -105,6 +105,9 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 ### shouldSetGoogleAccessTypeToOffline ###
 *shouldSetGoogleAccessTypeToOffline* (bool): When using Google IdP, a refresh token may need be requested in a non-standard way.
 
+### shouldShowCloudLoginByDefault ###
+*shouldShowCloudLoginByDefault* (bool): When not set or set to true, show cloud login. If false, shows mac login.
+
 ### shouldShowConfigureWifiButton ###
 *shouldShowConfigureWifiButton* (bool): Show Configure WiFi button in XCreds Login.
 
