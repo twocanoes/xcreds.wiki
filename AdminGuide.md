@@ -156,6 +156,18 @@ The easiest way configure is to use [Profile Creator](https://github.com/Profile
 ### idpHostName ###
 *idpHostName* (string): hostname of the page that has the password field. When the user submits the form, XCreds will use idpHostName to identify a page it needs to look for the password field. The password value is identified by a html id defined by passwordElementID. If this value is not defined. XCreds will look for login.microsoftonline.com and accounts.google.com. This value is commonly set for other IdP's and for Azure environments that use ADFS.
 
+### oidcmappingfirstname ###
+*oidcmappingfirstname* (string): Local DS to OIDC Mapping for First Name. Default value: "given_name". oidcmappingfirstname should be set to an OIDC claim for first name.
+
+### oidcmappinglastname ###
+*oidcmappinglastname* (string): Local DS to OIDC Mapping for Last Name. Default value: "family_name". oidcmappinglastname should be set to an OIDC claim for last name.
+
+### oidcmappingfullname ###
+*oidcmappingfullname* (string): Local DS to OIDC Mapping for Full Name. Default value: "name". oidcmappingfullname should be set to an OIDC claim for full name.
+
+### oidcmappinglusername ###
+*oidcmappingfullname* (string): Local DS to OIDC Mapping for Name. Default value: "name". oidcmappinglusername should be set to an OIDC claim for name.
+
 ### passwordElementID ###
 *passwordElementID* (string): password element id of the html element that has the password. It is read by using javascript to get the value (for example, for azure, the javascript 'document.getElementById('i0118').value' is sent. If this default is not set, standard values for Azure and Google Cloud will be used. To find out this value, use a browser to inspect the source of the page that has the password on it. Find the id of the textfield that has the password. Fill in the password and then open the javascript console. Run:
 
