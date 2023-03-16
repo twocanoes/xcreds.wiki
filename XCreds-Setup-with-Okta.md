@@ -1,7 +1,6 @@
 # XCreds Setup with Okta
 
-example mobile config [here](#).
-builds [here](https://github.com/twocanoes/xcreds/releases/tag/prebeta)
+okta example mobile config [here](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/okta/XCredsOktaTest.mobileconfig)
 1. Select Create App Integration:
 ![](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/okta/1.png)
 
@@ -26,4 +25,3 @@ builds [here](https://github.com/twocanoes/xcreds/releases/tag/prebeta)
 	Password Element ID: okta-signin-password
 
 ![](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/okta/9.png)
-
