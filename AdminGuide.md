@@ -29,6 +29,9 @@ See the [wiki](https://github.com/twocanoes/xcreds/wiki/XCreds-Setup-with-Azure-
 ## Google Cloud Setup
 See the [wiki](https://github.com/twocanoes/xcreds/wiki/XCreds-Setup-with-Google-OIDC) for Google setup instructions
 
+## Okta Setup
+See the [wiki](https://github.com/twocanoes/xcreds/wiki/XCreds-Setup-with-Okta) for Okta setup instructions
+
 
 # Download
 Download XCreds from the [github release page](https://github.com/twocanoes/xcreds/releases)
