@@ -7,7 +7,8 @@ builds [here](https://github.com/twocanoes/xcreds/releases/tag/prebeta)
 
 **Do not forget the trailing slash in the redirect URI and makes sure the type is Mobile**.
 
-	<img src="https://twocanoes-app-resources.s3.amazonaws.com/xcreds/app%20registration-name%20and%20redirect2.png" width="1200" />
+
+<img src="https://twocanoes-app-resources.s3.amazonaws.com/xcreds/app%20registration-name%20and%20redirect2.png" width="1200" />
 
 
 1. Once the app is created, note the Application (client) ID and the Directory (tenant) ID:
