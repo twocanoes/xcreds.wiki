@@ -19,13 +19,13 @@ login.live.com
 
 ## Other items to test
 
-###Setup 
+### Setup 
 1. Download profile creator at : [https://github.com/ProfileCreator/ProfileCreator]
 2. Turn on developer menu in prefs->advanced
 3. Install the manifest from [https://github.com/twocanoes/xcreds/releases/tag/prebeta] into ~/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications'
 ### Preference Keys
 [https://github.com/twocanoes/xcreds/wiki/AdminGuide]
 
-###Admin Guide
+### Admin Guide
 Review the admin guide and test items from there
 [https://github.com/twocanoes/xcreds/wiki/AdminGuide]
