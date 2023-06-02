@@ -1,5 +1,7 @@
 # XCreds: Sync Your Cloud Password to your Mac
 
+The definitive XCreds Admin Guide is now available at [https://twocanoes.com/knowledge-base/xcreds-admin-guide/](https://twocanoes.com/knowledge-base/xcreds-admin-guide/).  
+
 ## How It Works
 XCreds has 2 components: the XCreds app that runs in user space and XCreds Login Window that is a security agent that runs when the user is logging in to their mac. Both the security agent and the app share keychain items in the user's keychain to key track of the current local password and the tokens from the cloud provider. Both items prompt the user withe a web view to authenticate to their cloud provider, verify log in was successful and then updates the local password and user keychain passwords as needed. 
 
