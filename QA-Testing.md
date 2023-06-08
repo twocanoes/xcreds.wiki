@@ -24,21 +24,17 @@ Install license file and retest sign in from XCreds login window.
 
 Remove license from macOS settings > profiles, then update macOS system time to simulate license expiration and retest XCreds menubar app refresh and XCreds login window sign in.
 
+## Admin Guide
+Review the [admin guide](https://twocanoes.com/knowledge-base/xcreds-admin-guide/) and test items described there.
+
 ## Optional
 
 Change settings using Profile Creator to show/hide XCreds login window and menubar app components.
 
 To reset password, go to: login.live.com
 
-## Other items to test
+## Other
 
-1. Download profile creator at : [https://github.com/ProfileCreator/ProfileCreator]
+1. Download profile creator at : [https://github.com/ProfileCreator/ProfileCreator](https://github.com/ProfileCreator/ProfileCreator)
 2. Turn on developer menu in prefs->advanced
-3. Install the manifest from [https://github.com/twocanoes/xcreds/releases/tag/prebeta] into ~/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications'
-
-### Preference Keys
-[https://github.com/twocanoes/xcreds/wiki/AdminGuide]
-
-### Admin Guide
-Review the admin guide and test items from there
-[https://github.com/twocanoes/xcreds/wiki/AdminGuide]
+3. Install the manifest from [https://github.com/twocanoes/xcreds/releases/tag/prebeta](https://github.com/twocanoes/xcreds/releases/tag/prebeta) into `~/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications`
