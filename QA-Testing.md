@@ -6,7 +6,7 @@
 
 1. Install the mobileconfig file for the example Azure account:  [xcreds_example_azure.mobileconfig](https://github.com/twocanoes/xcreds/releases/tag/prebeta)
 
-1. Restart macOS and sign in using XCreds as the cloud provider user account "fred@twocanoes.com". Use the Azure user password provided separately.  Confirm a macOS user account is created for the Azure user account.
+1. Restart macOS and sign in using XCreds as the cloud provider user account fred@twocanoes.com. Use the Azure user password provided separately.  Confirm a macOS user account is created for the Azure user account.
 
 1. Check about the dialog content.
 
