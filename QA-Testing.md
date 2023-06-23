@@ -8,6 +8,8 @@
 
 1. Restart macOS and sign in using XCreds as the cloud provider user account fred@twocanoes.com. Use the Azure user password provided separately.  Confirm a macOS user account is created for the Azure user account.
 
+1. Launch XCreds from the Applications folder in Finder.  
+
 1. Check about the dialog content.
 
 1. Check refresh from menubar.
