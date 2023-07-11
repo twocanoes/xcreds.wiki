@@ -89,7 +89,7 @@ See [what's new page](https://twocanoes.com/knowledge-base/whats-new-in-xcreds-3
 
 #### ADDomain
 
-An AD server is currently running locally 192.168.1.244.  Configure the test machine in macOS settings by searching for DNS and selecting DNS Domains.  Under DNS Servers click the plus button to add a new item with the value 192.168.1.244.  Then in Profile Creator set the value of the test profile key `ADDomain` to be `twocanoes.com`.  Check with someone maintaining the AD server to verify user account credentials to use for testing.  On a machine with DNS configured and a profile installed with this setting for ADDomain it should be possible to go to the XCreds sign in screen, click `Switch Login Window` to go to the local XCreds sign in screen, and then sign into macOS using the relevant AD user credentials.  After signing in go to macOS settings > Users & Groups.  Verify that the username, first name, and last name values are as expected.
+Verify that an Active Directory server is currently running locally 192.168.1.244.  Configure the XCreds test machine in macOS settings by searching for DNS and selecting DNS Domains.  Under DNS Servers click the plus button to add a new item with the value 192.168.1.244.  Then in Profile Creator set the value of the test profile key `ADDomain` to be `twocanoes.com`.  Check with someone maintaining the AD server to verify user account credentials to use for testing.  On a machine with DNS configured and a profile installed with this setting for ADDomain it should be possible to go to the XCreds sign in screen, click `Switch Login Window` to go to the local XCreds sign in screen, and then sign into macOS using the relevant AD user credentials.  After signing in go to macOS settings > Users & Groups.  Verify that the username, first name, and last name values are as expected.
 
 Next verify that a Kerberos ticket is created when signed in to macOS as the AD user created by XCreds.  Use Spotlight to search for and open an app called Ticket Viewer.  When Ticket Viewer opens it should show an entry in the list shown.  If nothing is shown in the Ticket Viewer list verify that the AD server machine is running.  If the AD server is running and Ticket Viewer does not list any tickets, file a bug for further examination.
 
@@ -132,7 +132,9 @@ Use Profile Creator to set the key `settingsOverrideScriptPath` to be `/usr/loca
 
 #### Other
 
-Also test the following new keys as described in the admin guide: 
+Test the following new keys as described in the admin guide: 
 
 1. shouldShowCloudLoginByDefault
 1. shouldShowMacLoginButton
+
+Then check changing all other preferences from the admin guide except those listed above that should not be tested.  
