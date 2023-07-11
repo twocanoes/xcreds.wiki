@@ -130,3 +130,9 @@ cat /usr/local/xcreds/override.plist|sed "s|DESKTOPPICTUREPATH|${desktoppicture}
 
 Use Profile Creator to set the key `settingsOverrideScriptPath` to be `/usr/local/xcreds/override.sh` or what is the current full file path to the test script file if named or located differently than described here.  Install the profile and sign out of macOS.  Verify that the script sets a random background image for the XCreds login screen that changes every time the XCreds login screen is shown.  Note that displaying a background image may be dependent on the settings for `loginWindowHeight` and `loginWindowWidth`.  It may be necessary to change these values in the profile and then install the updated profile in order to see the background image.  
 
+#### Other
+
+Also test the following new keys as described in the admin guide: 
+
+1. shouldShowCloudLoginByDefault
+1. shouldShowMacLoginButton
