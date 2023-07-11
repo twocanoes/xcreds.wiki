@@ -44,6 +44,10 @@ It may be necessary to verify the Azure mobileconfig file value for `redirectURI
 
 If anything in testing requires reverting to the regular macOS login window to sign in, go to the XCreds cloud login window and hold down the Command key when clicking Switch Login Window.  This is not intended for end users but can be used for testing to be able to log in using the regular macOS login window.  
 
+### Background Image URL
+
+The setting for `loginWindowBackgroundImageURL` should change both the XCreds cloud login window background and the XCreds local login window.  The image for this needs to be of type heic, png, or jpeg.  Also to be able to see this background on the XCreds cloud login window, the settings for `loginWindowWidth` and `loginWindowHeight` need to be set in the profile as well to, for example, 500 each.
+
 ## Advanced Settings Testing
 
 See the [Admin Guide preferences section](https://twocanoes.com/knowledge-base/xcreds-admin-guide#preferences) to set up Profile Creator.  Profile Creator is used to prepare a mobileconfig file that will change the default XCreds settings.  
