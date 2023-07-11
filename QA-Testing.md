@@ -142,6 +142,16 @@ cat /usr/local/xcreds/override.plist|sed "s|DESKTOPPICTUREPATH|${desktoppicture}
 
 Use Profile Creator to set the key `settingsOverrideScriptPath` to be `/usr/local/xcreds/override.sh` or what is the current full file path to the test script file if named or located differently than described here.  Also in Profile Creator set the values for both `loginWindowHeight` and `loginWindowWidth` to be 500.  Save, export, and install the profile, then sign out of macOS.  Verify that the script sets a random background image for the XCreds login screen that changes every time the XCreds login screen is shown.  Note that displaying a background image requires values be set for `loginWindowHeight` and `loginWindowWidth`.  If the background image is not seen on the XCreds login window review the contents of the profile to confirm these were included.  
 
+#### localAdminUserName, localAdminPassword
+
+These should not normally be set in the profile directly, however this should be done for testing.  Verify a current admin account's credentials on the test machine and use this user name and password in Profile Creator to set these keys.  Install the profile and remove any other profiles previously installed.  
+
+In Azure Portal go to the Users section and reset the password for a user that has previously signed into the XCreds test machine.  Copy the new password shown for later use.
+
+Sign out of macOS on the XCreds test machine and use the XCreds local login window to sign in as this Azure user.  
+
+After signing in as a user whose password was reset, verify that the user's Keychain was moved aside and a new one was created. This is done using Finder.  In Finder press Command-Shift-G to go to the path `~/Library/Keychains/`.  There should be a new Keychain file in this folder along with the previous one that was moved aside.  
+
 #### Other
 
 Test the following new keys as described in the admin guide: 
