@@ -46,7 +46,7 @@ When testing unreleased builds of XCreds it is necessary to update Profile Creat
 
 ### Create A Profile
 
-In Profile Creator click the plus button to create a new profile.  Give it a name such as `XCreds simple`.  Next a few lines below the box for profile name find `Payload Scope` and select `System`.  Then from the toolbar at the left side find where it says `General 1 Payload` and below this find where there is a row with a checkmark, an Apple logo, and an App Store logo.  Click the App Store logo, then below this scroll to the bottom and find the item named XCreds.  Drag the XCreds item up to just under where is says `General 1 Payload`.
+In Profile Creator click the plus button to create a new profile and give it a name in the box for display name.  Next a few lines below the box for profile name find `Payload Scope` and select `System`.  Then from the toolbar at the left side find where it says `General 1 Payload` and below this find where there is a row with a checkmark, an Apple logo, and an App Store logo.  Click the App Store logo, then below this scroll to the bottom and find the item named XCreds.  Drag the XCreds item up to just under where is says `General 1 Payload`.
 
 There should now be one item that says `General 1 Payload` and one that says `XCreds 1 Payload`.  Click on the XCreds one and confirm that the current XCreds version and build numbers are shown near the top of the window.  
 
@@ -84,3 +84,50 @@ See [what's new page](https://twocanoes.com/knowledge-base/whats-new-in-xcreds-3
 1. shouldShowPreferencesOnStart
 1. KeychainReset
 1. shouldFindPasswordElement
+
+### How to test new keys
+
+#### ADDomain
+
+An AD server is currently running locally 192.168.1.244.  Configure the test machine in macOS settings by searching for DNS and selecting DNS Domains.  Under DNS Servers click the plus button to add a new item with the value 192.168.1.244.  Then in Profile Creator set the value of the test profile key `ADDomain` to be `twocanoes.com`.  Check with someone maintaining the AD server to verify user account credentials to use for testing.  On a machine with DNS configured and a profile installed with this setting for ADDomain it should be possible to go to the XCreds sign in screen, click `Switch Login Window` to go to the local XCreds sign in screen, and then sign into macOS using the relevant AD user credentials.  After signing in go to macOS settings > Users & Groups.  Verify that the username, first name, and last name values are as expected.
+
+Next verify that a Kerberos ticket is created when signed in to macOS as the AD user created by XCreds.  Use Spotlight to search for and open an app called Ticket Viewer.  When Ticket Viewer opens it should show an entry in the list shown.  If nothing is shown in the Ticket Viewer list verify that the AD server machine is running.  If the AD server is running and Ticket Viewer does not list any tickets, file a bug for further examination.
+
+Note that this DNS configuration will disrupt normal behavior when going to `twocanoes.com` in a browser.  If necessary go back to macOS settings for DNS and remove the DNS Servers item added to restore normal behavior for this.
+
+#### CreateAdminIfGroupMember
+
+From Azure Portal go to Users and verify two user accounts to use.  Click on one of these user accounts to add them to a group.  If necessary click `Groups` from the left navigation and verify a group to use or add a new one.  Copy the `Object Id` for this group.  Go back to the page for the target Azure user and assign them to the relevant group.  Verify that this target user is assigned to this group and the other target user is not assigned to the group.  Use Profile Creator to set the value of the test profile key `CreateAdminIfGroupMember` to be the object ID previously copied for the Azure group.  Install the profile on a machine that does not yet have user accounts for the two target Azure users.  Then use the XCreds cloud login window to sign in as each of these Azure users.  After signing in as both, go to macOS settings > Users & Groups.  Verify that the user assigned to the Azure group was created in macOS as `Admin` and the other user was created as `Standard`.  
+
+#### shouldSwitchToLoginWindowWhenLocked
+
+Use Profile Creator to set `shouldSwitchToLoginWindowWhenLocked` as checked or edit the file directly and set the value for this key as `true`.  After installing the profile launch XCreds from the Applications folder.  Then from the macOS Apple menu, lock the screen and press the escape key.  Then sign back in and verify that the XCreds cloud login window was shown for this.  After signing in verify that the XCreds menubar item is still present to indicate that the user session was maintained.  
+
+#### settingsOverrideScriptPath
+
+See the example plist content shown below.  Copy this content into a text editor and save the file as `override.plist`.  In Finder press Command-Shift-G and enter the path `/usr/local` and press enter.  Create a new folder called `xcreds` and copy the plist file there.  
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>loginWindowBackgroundImageURL</key>
+    <string>file://DESKTOPPICTUREPATH</string>
+</dict>
+</plist>
+```
+
+See the test script content shown below.  Paste this content into a text editor and save the file as `override.sh`.  Use Terminal to change ownership of the file to root: `chown root /path/to/file`.  Then change permissions of the file to 755 by running `chmod 755 /path/to/file`.  Then copy the script file to the `/user/local/xcreds` folder used for the the plist file.  
+
+```
+#!/bin/sh
+dir="/System/Library/Desktop Pictures"
+desktoppicture=`/bin/ls -1 "$dir"/*.heic | sort --random-sort | head -1`
+
+cat /usr/local/xcreds/override.plist|sed "s|DESKTOPPICTUREPATH|${desktoppicture}|g"
+```
+
+Use Profile Creator to set the key `settingsOverrideScriptPath` to be `/usr/local/xcreds/override.sh` or what is the current full file path to the test script file if named or located differently than described here.  Install the profile and sign out of macOS.  Verify that the script sets a random background image for the XCreds login screen that changes every time the XCreds login screen is shown.  Note that displaying a background image may be dependent on the settings for `loginWindowHeight` and `loginWindowWidth`.  It may be necessary to change these values in the profile and then install the updated profile in order to see the background image.  
+
+Verify a local admin account already set up on the test machine used and note its user name and password.  
