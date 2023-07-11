@@ -26,6 +26,16 @@
 
 1. Remove license from macOS settings > profiles.  Confirm the trial status message is shown again and note the trial time duration it states.  Update the macOS system time to simulate going beyond the expected trial end date. Retest XCreds menubar item refresh and XCreds login window sign in and confirm expected result.
 
+## Troubleshooting
+
+### Client ID
+
+It may be necessary to update the Azure mobileconfig file value for `clientID` to match the value for the example Azure account.  The clientID can be found from the [Azure Portal](https://portal.azure.com) by searching for `App Registrations`, then clicking `All applications` and finding the record for `xcreds`.  This will show the value to use for XCreds for `Application (client) ID`.
+
+### Redirect URI
+
+It may be necessary to verify the Azure mobileconfig file value for `redirectURI`.  This can be any value but must match configuration in Azure Portal.  Go to [Azure Portal](https://portal.azure.com) > `App Registrations` > `All applications` > `xcreds`.  Click on `Redirect URIs` and verify the correct value to use in the mobileconfig file or add a new redirect URI in Azure Portal for this.
+
 ## Advanced Settings Testing
 
 See the [Admin Guide preferences section](https://twocanoes.com/knowledge-base/xcreds-admin-guide#preferences) to set up Profile Creator.  Profile Creator is used to prepare a mobileconfig file that will change the default XCreds settings.  
