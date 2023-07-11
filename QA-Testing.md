@@ -36,6 +36,10 @@ It may be necessary to update the Azure mobileconfig file value for `clientID` t
 
 It may be necessary to verify the Azure mobileconfig file value for `redirectURI`.  This can be any value but must match configuration in Azure Portal.  Go to [Azure Portal](https://portal.azure.com) > `App Registrations` > `All applications` > `xcreds`.  Click on `Redirect URIs` and verify the correct value to use in the mobileconfig file or add a new redirect URI in Azure Portal for this.
 
+### Revert to Regular macOS Login Window
+
+If anything in testing requires reverting to the regular macOS login window to sign in, go to the XCreds cloud login window and hold down the Command key when clicking Switch Login Window.  This is not intended for end users but can be used for testing to be able to log in using the regular macOS login window.  
+
 ## Advanced Settings Testing
 
 See the [Admin Guide preferences section](https://twocanoes.com/knowledge-base/xcreds-admin-guide#preferences) to set up Profile Creator.  Profile Creator is used to prepare a mobileconfig file that will change the default XCreds settings.  
