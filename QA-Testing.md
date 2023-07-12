@@ -32,6 +32,14 @@
 
 If the current mobileconfig file used for XCreds settings was recently created with Profile Creator, double check that Profile Creator has the `General` tab section for `Payload Scope` is set to `System`.  If this is left as the default value of `User` the XCreds login window webview will display an error or waiting message.
 
+### Profile Content
+
+It can be helpful to view the content of the installed settings profile in `macOS Preferences > Privacy & Security > Profiles`.  When saving and exporting a settings profile from Profile Creator it can be easy to miss that a setting change was not included in the exported file.  When in doubt go to macOS Preferences and view the content of the installed profile to confirm the settings values included.  
+
+### Use Text Editor for Quick Settings Profile Changes
+
+When testing quick changes to a settings profile it can sometimes be better to use a text editor instead of Profile Creator.  This requires care to edit XML keys manually but can be faster for some testing scenarios.
+
 ### Client ID
 
 It may be necessary to update the Azure mobileconfig file value for `clientID` to match the value for the example Azure account.  The clientID can be found from the [Azure Portal](https://portal.azure.com) by searching for `App Registrations`, then clicking `All applications` and finding the record for `xcreds`.  This will show the value to use for XCreds for `Application (client) ID`.
