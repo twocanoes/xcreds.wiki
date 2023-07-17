@@ -84,7 +84,7 @@ Use [Azure Portal](https://portal.azure.com) User section to manage user account
 
 ## Version 3.1
 
-See [what's new page](https://twocanoes.com/knowledge-base/whats-new-in-xcreds-3-1/) ([temporary link](https://twocanoes.com/?post_type=epkb_post_type_1&p=13402))
+See [what's new page](https://twocanoes.com/knowledge-base/whats-new-in-xcreds-3-1/)
 
 ### Keys that will not be tested
 
