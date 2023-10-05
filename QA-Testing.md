@@ -172,3 +172,25 @@ Test the following new keys as described in the admin guide:
 1. shouldShowMacLoginButton
 
 Then check changing all other preferences from the admin guide except those listed above that should not be tested.  
+
+## Version 3.2
+
+See [what's new page](https://twocanoes.com/knowledge-base/whats-new-in-xcreds-3-2/)
+
+### Keys that will not be tested
+
+1. ropgClientID
+1. ropgClientSecret
+1. shouldVerifyPasswordWithRopg
+
+Testing for these should be skipped until testing materials for Okta authentication can be made available. 
+
+### How to test new keys
+
+#### shouldPreferLocalLoginInsteadOfCloudLogin
+
+Set this key to true, apply the mobileconfig file, then sign out and confirm that the local login window is shown first instead of the cloud login window.
+
+#### shouldDetectNetworkToDetermineLoginWindow
+
+Set this key to true, apply the mobileconfig file, and turn off WiFi.  Confirm no other XCreds settings are changed that would affect choice of login window, then sign out and confirm that the local login window is shown first instead of the cloud login window.  Sign back in and turn on WiFI, then sign out again and confirm that the cloud login window is shown first.  
