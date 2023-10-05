@@ -6,7 +6,9 @@
 
 1. Create an admin account named "tcadmin" on macOS and install the [target build of XCreds](https://github.com/twocanoes/xcreds/releases/tag/prebeta).
 
-1. Install the mobileconfig file for the example Azure account:  [xcreds_example_azure.mobileconfig](https://github.com/twocanoes/xcreds/releases/tag/prebeta).  (Testing is not currently done for these identity providers: Google, Okta.)
+1. Download the mobileconfig file for example Azure account:  [xcreds_example_azure.mobileconfig](https://github.com/twocanoes/xcreds/releases/tag/prebeta).  (Testing is not currently done for these identity providers: Google, Okta.)
+
+1. Open the example Azure mobileconfig file in a text editor and find the section for `clientID`.  Replace the [redacted] value for `clientID` with the current value for the test Azure account.  This value should either be provided for testing or can be found from Azure Portal (See [Azure section](#azure-user-account-management) below). 
 
 1. Restart macOS and sign in using XCreds with the cloud provider user credentials provided separately.  Confirm a macOS user account is created for the Azure user account.
 
