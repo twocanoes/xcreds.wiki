@@ -18,7 +18,7 @@
 
 1. Sign out of macOS and note the macOS username shown when signing out.  Then from the XCreds cloud login window click "Switch Login Window" and confirm signing in using the macOS username for this account along with the same password entered earlier.  
 
-1. Turn off WiFi (if using Virtual Buddy, go to `macOS settings > Network > Ethernet` and click `Make Inactive`). While network access is disabled, sign out of macOS, then from the XCreds cloud login window click "Switch Login Window" and try signing in using an existing macOS username and password.
+1. Turn off WiFi (if using Virtual Buddy, go to `macOS settings > Network > Ethernet` and click `Make Inactive`). While network access is disabled, sign out of macOS, then from the XCreds cloud login window click "Switch Login Window" and try signing in using an existing macOS username and password.  Turn WiFi back on before proceeding.
 
 1. Confirm that a trial status message is shown on the XCreds login window.
 
