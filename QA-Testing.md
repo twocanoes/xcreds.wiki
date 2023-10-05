@@ -18,13 +18,13 @@
 
 1. Sign out of macOS and note the macOS username shown when signing out.  Then from the XCreds cloud login window click "Switch Login Window" and confirm signing in using the macOS username for this account along with the same password entered earlier.  
 
-1. Turn off WiFi (if using Virtual Buddy, go to `macOS settings > Network > Ethernet` and click `Make Inactive`). While network access is disabled, sign out of macOS, then from the XCreds cloud login window click "Switch Login Window" and try signing in using an existing macOS username and password.  Turn WiFi back on before proceeding.
+1. Turn off WiFi (if using Virtual Buddy, go to `macOS settings > Network > Ethernet` and click `Make Inactive`). While network access is disabled, sign out of macOS, then from the XCreds cloud login window click "Switch Login Window" and try signing in using an existing macOS username and password.  Turn WiFi back on before proceeding further.
 
 1. Confirm that a trial status message is shown on the XCreds login window.
 
 1. Install an XCreds license file, then sign out of macOS and confirm the trial status message is no longer shown and that the user can sign in again from the XCreds cloud login window.
 
-1. Remove license from macOS settings > profiles.  Confirm the trial status message is shown again and note the trial time duration it states.  Update the macOS system time to simulate going beyond the expected trial end date. Retest XCreds menubar item refresh and XCreds login window sign in and confirm expected result.
+1. Remove license from macOS settings > profiles.  Confirm the trial status message is shown again and note the trial time duration it states.  Update the macOS system time to simulate going beyond the expected trial end date. Retest XCreds menubar item refresh and XCreds login window sign in and confirm expected result.  Reset macOS time to normal before proceeding further.
 
 ## Troubleshooting
 
