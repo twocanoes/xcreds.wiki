@@ -142,7 +142,7 @@ See the example plist content shown below.  Copy this content into a text editor
 </plist>
 ```
 
-See the test script content shown below.  Paste this content into a text editor and save the file as `override.sh`.  Use Terminal to change ownership of the file to securityagent: `chown _securityagent /path/to/file`.  Then change permissions of the file to 700 by running `chmod 700 /path/to/file`.  Then copy the script file to the `/user/local/xcreds` folder used for the the plist file.  
+See the test script content shown below.  Paste this content into a text editor and save the file as `override.sh`.  Use Terminal to change ownership of the file to securityagent: `sudo chown _securityagent /path/to/file`.  Then change permissions of the file to 700 by running `sudo chmod 700 /path/to/file`.  Then copy the script file to the `/user/local/xcreds` folder used for the the plist file.  
 
 ```
 #!/bin/sh
