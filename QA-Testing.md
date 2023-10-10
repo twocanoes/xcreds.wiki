@@ -146,8 +146,8 @@ See the test script content shown below.  Paste this content into a text editor 
 
 ```
 #!/bin/sh
-dir="/System/Library/Desktop Pictures"
-desktoppicture=`/bin/ls -1 "$dir"/*.heic | sort --random-sort | head -1`
+dir="/System/Library/Desktop Pictures/Solid Colors"
+desktoppicture=`/bin/ls -1 "$dir"/*.png | sort --random-sort | head -1`
 
 cat /usr/local/xcreds/override.plist|sed "s|DESKTOPPICTUREPATH|${desktoppicture}|g"
 ```
