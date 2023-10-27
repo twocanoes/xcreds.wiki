@@ -117,6 +117,8 @@ Launch XCreds from the Applications folder.  Check if the cloud login window is 
 
 Next with the XCreds menubar item running, verify that a Kerberos ticket is created when signed in to macOS as the AD user created by XCreds.  Use Spotlight to search for and open an app called Ticket Viewer.  When Ticket Viewer opens it should show an entry in the list shown.  If nothing is shown in the Ticket Viewer list verify that the AD server machine is running.  If the AD server is running and Ticket Viewer does not list any tickets, file a bug for further examination.
 
+Next test changing the user password.  When signed in to macOS as an AD user, open Ticket Viewer and use the button to change password.  Then sign out of macOS and sign in again as the AD user using the new password.  Make sure that no configuration is in place the would force offline authentication.  Verify that the AD user can sign in using the new password.  After signing in again, open Ticket Viewer and change the password back to the original value for future testing.  
+
 Note that this DNS configuration will disrupt normal behavior when going to `twocanoes.com` in a browser.  If necessary go back to macOS settings for DNS and remove the DNS Servers item added to restore normal behavior for this.
 
 #### CreateAdminIfGroupMember
