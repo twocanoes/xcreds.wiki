@@ -195,4 +195,4 @@ Set this key to true, apply the mobileconfig file, then sign out and confirm tha
 
 #### shouldDetectNetworkToDetermineLoginWindow
 
-Set this key to true, apply the mobileconfig file, and turn off WiFi.  Confirm no other XCreds settings are changed that would affect choice of login window, then sign out and confirm that the local login window is shown first instead of the cloud login window.  Sign back in and turn on WiFI, then sign out again and confirm that the cloud login window is shown first.  
+Set this key to true, apply the mobileconfig file, and turn off WiFi.  Confirm no other XCreds settings are changed that would affect choice of login window, then sign out and confirm that the local login window is shown first instead of the cloud login window.  Sign back in and turn on WiFi, then sign out again and confirm that the cloud login window is shown first.  
