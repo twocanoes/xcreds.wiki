@@ -4,9 +4,9 @@
 
 1. Start with a new install of the current release of macOS.  Use [Virtual Buddy](https://www.macupdate.com/app/mac/64005/virtualbuddy) to create a VM for this or a new macOS install on hardware if available.  
 
-1. Create an admin account named "tcadmin" on macOS and install the [target build of XCreds](https://github.com/twocanoes/xcreds/releases/tag/prebeta).
+1. Create an admin account on macOS and install the [target build of XCreds](https://github.com/twocanoes/xcreds/releases/tag/prebeta).
 
-1. Download the mobileconfig file for example Azure account:  [xcreds_example_azure.mobileconfig](https://twocanoes.com/knowledge-base/xcreds-setup-with-azure-oidc/).  (Testing is not currently done for these identity providers: Google, Okta.)
+1. Download the example mobileconfig file from the [Azure setup page](https://twocanoes.com/knowledge-base/xcreds-setup-with-azure-oidc/) and [Okta setup page](https://twocanoes.com/knowledge-base/xcreds-setup-with-okta/).  (Testing is not currently done for Google IdP.)
 
 1. Open the example Azure mobileconfig file in a text editor and find the section for `clientID`.  Replace the [redacted] value for `clientID` with the current value for the test Azure account.  This value should either be provided for testing or can be found from Azure Portal (See [Azure section](#azure-user-account-management) below). 
 
