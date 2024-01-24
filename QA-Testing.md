@@ -18,7 +18,7 @@
 
 1. Click the menubar item, then check the About the dialog content.
 
-1. Click the menubar item, then click "Refresh" and confirm re-entering cloud credentials shows no indication of failure.
+1. Click the menubar item, then click "Sign In" and confirm re-entering cloud credentials shows no indication of failure.
 
 1. Sign out of macOS and note the macOS username shown when signing out.  Then from the XCreds cloud login window click "Switch Login Window" and confirm signing in using the macOS username for this account along with the same password entered earlier.  
 
