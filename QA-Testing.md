@@ -8,6 +8,12 @@
 
 1. Download the example mobileconfig file from the [Azure setup page](https://twocanoes.com/knowledge-base/xcreds-setup-with-azure-oidc/) and [Okta setup page](https://twocanoes.com/knowledge-base/xcreds-setup-with-okta/).  (Testing is not currently done for Google IdP.)
 
+1. Download the [example profiles](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/xcreds_example_profiles.zip) and begin by installing "xcreds preferences 1" that sets the basic preferences for Azure authentication.  (Testing is not currently done for Google IdP.)
+
+1. The other example profiles include collections of preferences that can be tested together.  They also include separate profiles to test basic authentication for Okta and Okta with ROPG.  (Testing is not currently done for Google IdP.)
+
+1. Use [XCreds preference testing worksheet](https://docs.google.com/spreadsheets/d/1xbzijd0-x1_Oy2aBa0CrOqBj1ZyBFSkikNPWUtr25KM/edit#gid=0) (Twocanoes internal link) to record testing status for each preference on the target build.  The worksheet also includes information to help with the testing process.  
+
 1. Open the example Azure mobileconfig file in a text editor and find the section for `clientID`.  Replace the [redacted] value for `clientID` with the current value for the test Azure account.  This value should either be provided for testing or can be found from Azure Portal (See [Azure section](#azure-user-account-management) below). Repeat the same for the Okta mobileconfig file.
 
 1. Double click the Azure mobileconfig file and go to macOS preferences > Privacy & Security > Profiles.  Click on the new profile to install it.
