@@ -168,7 +168,7 @@ These should not normally be set in the profile directly, however this should be
 
 In Azure Portal go to the Users section and reset the password for a user that has previously signed into the XCreds test machine.  Copy the new password shown for later use.
 
-Sign out of macOS on the XCreds test machine and use the XCreds cloud login window to sign in as this Azure user.  When prompted enter the temporary value for the current password and choose a new password that is different than the original password before it was reset.  
+Sign out of macOS on the XCreds test machine and use the XCreds cloud login window to sign in as this Azure user.  When prompted enter the temporary value for the current password and choose a new password that is different than the original password before it was reset.  A prompt should be shown asking for the old local password.  Do not enter the old local password and instead click the `Reset` button.  The user should then be logged in to macOS without being prompted for an admin password to approve the password change.
 
 After signing in to macOS as the user whose password was reset, verify that the user's Keychain was moved aside and a new one was created. This is done using Finder.  In Finder press Command-Shift-G to go to the path `~/Library/Keychains/`.  There should be a new Keychain file in this folder along with the previous one that was renamed, both with names beginning with `login` and with the file extension `keychain-db`.  
 
