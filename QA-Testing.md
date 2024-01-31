@@ -6,7 +6,7 @@
 
 1. Create an admin account on macOS and install the [target build of XCreds](https://github.com/twocanoes/xcreds/releases/tag/prebeta).
 
-1. Download the [example profiles](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/xcreds_example_profiles.zip) and begin by installing `xcreds preferences 1` that sets the basic preferences for Azure authentication.  (Testing is not currently done for Google IdP.)
+1. Download the [example profiles](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/xcreds_example_profiles.zip) and begin by installing `xcreds preferences 1` that sets the basic preferences for Azure authentication.  
 
 1. The other example profiles include collections of preferences that can be tested together.  They also include separate profiles to test basic authentication for Okta and Okta with ROPG.  (Testing is not currently done for Google IdP.)
 
