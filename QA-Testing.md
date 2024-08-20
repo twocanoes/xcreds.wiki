@@ -64,6 +64,17 @@ If anything in testing requires reverting to the regular macOS login window to s
 
 The setting for `loginWindowBackgroundImageURL` should change both the XCreds cloud login window background and the XCreds local login window.  The image for this needs to be of type heic, png, or jpeg.  Also to be able to see this background on the XCreds cloud login window, the settings for `loginWindowWidth` and `loginWindowHeight` need to be set in the profile as well to, for example, 500 each.
 
+### Self Healing and Restore Login Window Access
+
+If a testing scenario results in an error rendering the login screen, or configuration is done to hide the login window option buttons and then these buttons become necessary to proceed, reboot to the recovery partition and run the following commands in Terminal to reset the XCreds auth DB and overlay.  This will cause XCreds to self-heal and recreate these components, which should restore the access needed.  
+
+```
+mv /Volumes/Macintosh \HD/var/db/auth.db /Volumes/Macintosh \HD/var/db/auth.db.aside
+```
+```
+mv /Volumes/Macintosh \HD/Library/LaunchAgents/com.twocanoes.xcreds-overlay.plist /Volumes/Macintosh \HD/Library/LaunchAgents/com.twocanoes.xcreds-overlay.plist.aside
+```
+
 ## Advanced Settings Testing
 
 See the [Admin Guide preferences section](https://twocanoes.com/knowledge-base/xcreds-admin-guide#preferences) to set up Profile Creator.  Profile Creator is used to prepare a mobileconfig file that will change the default XCreds settings.  
