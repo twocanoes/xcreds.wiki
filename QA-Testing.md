@@ -66,7 +66,9 @@ The setting for `loginWindowBackgroundImageURL` should change both the XCreds cl
 
 ### Self Healing and Restore Login Window Access
 
-If a testing scenario results in an error rendering the login screen, or configuration is done to hide the login window option buttons and then these buttons become necessary to proceed, reboot to the recovery partition and run the following commands in Terminal to reset the XCreds auth DB and overlay.  This will cause XCreds to self-heal and recreate these components, which should restore the access needed.  
+If a testing scenario results in an error rendering the login screen, or configuration is done to hide the login window option buttons and then these buttons become necessary to proceed, reboot to the recovery partition and run the following commands in Terminal to reset the XCreds auth DB and overlay.  This will cause XCreds to self-heal and recreate the `auth.db` file, which should restore the access needed.  
+
+Note: after doing this and logging in it will be necessary to rename the `com.twocanoes.xcreds-overlay.plist` file back to the original name in order to restore showing the XCreds sign-in screen.
 
 ```
 mv /Volumes/Macintosh \HD/var/db/auth.db /Volumes/Macintosh \HD/var/db/auth.db.aside
