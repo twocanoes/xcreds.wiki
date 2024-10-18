@@ -8,7 +8,7 @@
 
 1. Download the [example profiles](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/xcreds_example_profiles.zip) and begin by installing `xcreds preferences 1` that sets the basic preferences for Azure authentication.  
 
-1. The other example profiles include collections of preferences that can be tested together.  They also include separate profiles to test basic authentication for Okta and Okta with ROPG.  (Testing is not currently done for Google IdP.)
+1. The other example profiles include collections of preferences that can be tested together.  They also include separate profiles to test basic authentication for Okta and Okta with ROPG, and for Google.
 
 1. Use [XCreds preference testing worksheet](https://docs.google.com/spreadsheets/d/1xbzijd0-x1_Oy2aBa0CrOqBj1ZyBFSkikNPWUtr25KM/edit#gid=0) (Twocanoes internal link) to record testing status for each preference on the target build.  The worksheet also includes information to help with the testing process.  
 
