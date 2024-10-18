@@ -35,6 +35,7 @@ This key adds "&resource=value" (where value is the value set for the "resource"
 ### Sample Configuration Profile
 
 Below is a working sample configuration. The clientSecret and tenet have been removed.
+
 	<?xml version="1.0" encoding="UTF-8"?>
 	<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 	<plist version="1.0">
