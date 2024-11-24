@@ -22,7 +22,7 @@ Open Terminal and add RFID users by running the command below. Adjust fullname, 
 
 `sudo /Applications/XCreds.app/Contents/MacOS/XCreds import-user --fullname "Timothy Perfitt" --username "tperfitt" --password "twocanoes" --rfiduid "048d77c2cb7a80"`
 
-repeat this for any additional users that are associated with RFID cards you have. There are options to import a list of users and manage the user database. Run `/Applications/XCreds.app/Contents/MacOS/XCreds -h` to see the options.
+Repeat this command for any additional users that are associated with RFID cards will be used to log in. There are options to import a list of users and manage the user database. Run `/Applications/XCreds.app/Contents/MacOS/XCreds -h` to see the options.
 
 ## Testing
 1. Restart the Mac.
