@@ -13,7 +13,7 @@ To login to XCreds with an RFID, the user account information must be imported t
 1. Install fresh copy of macOS Sequoia on a Mac. 
 1. Setup the mac with setup assistant.
 1. At the desktop, Install xcreds, selecting a build that is version 5.1, build 7205 or later, from the [prebeta builds](https://github.com/twocanoes/xcreds/releases/tag/prebeta).
-1. Install [configuration profile] (https://twocanoes-app-resources.s3.amazonaws.com/xcreds/xcreds_profile_rfid.configprofile) and approve in system settings.
+1. Install [configuration profile](https://twocanoes-app-resources.s3.amazonaws.com/xcreds/xcreds_profile_rfid.configprofile) and approve in system settings.
 1. Plug in CCID reader and approve access to the accessory. This can also be set in System Settings or via MDM.
 
 ## Creating RFID Users
