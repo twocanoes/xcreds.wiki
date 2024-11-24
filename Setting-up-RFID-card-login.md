@@ -35,5 +35,5 @@ repeat this for any additional users that are associated with RFID cards you hav
 * shouldSwitchToLoginWindowWhenLocked:true. This setting will switch make the mac switch to the login window from the lock screen. The XCreds app must be running in userspace to activate the switching.
 
 ## Logging
-The sample configuration 
+The sample configuration profile sets up debug logging. The XCreds login window logs to /tmp/xcreds/xcreds.log. It is helpful to turn on SSH and ssh into the test mac and look at the log with `tail -F /tmp/xcreds/xcreds.log` to see live output. Otherwise, the log can be viewed after logging in. The log is deleted on each reboot.
 
