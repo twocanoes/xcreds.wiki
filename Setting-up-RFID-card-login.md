@@ -17,7 +17,8 @@ To login to XCreds with an RFID, the user account information must be imported t
 1. Plug in CCID reader and approve access to the accessory. Allowing accessory access can also be set in System Settings or via MDM.
 
 ## Creating RFID Users
-1. Open Terminal and add RFID users by running the command below. Adjust fullname, username, password, and rfiduid for as appropriate for each user. If a RFID UID is not recognized, it is logged to the log in /tmp (see the Logging section).
+
+Open Terminal and add RFID users by running the command below. Adjust fullname, username, password, and rfiduid for as appropriate for each user. If a RFID UID is not recognized, it is logged to the log in /tmp (see the Logging section).
 
 `sudo /Applications/XCreds.app/Contents/MacOS/XCreds import-user --fullname "Timothy Perfitt" --username "tperfitt" --password "twocanoes" --rfiduid "048d77c2cb7a80"`
 
