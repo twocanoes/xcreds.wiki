@@ -1,5 +1,7 @@
 ## Requirements:
-Apple Silicon or Intel Mac
+* Apple Silicon or Intel Mac
+* CCID Compliant RFID Reader
+* RFID Card
 
 ## Overview
 The RFID reader support in XCreds supports any CCID reader supports reading in RFID cards and tags. When a card is tapped, the reader passes the RFID UID to XCreds at the login window. XCreds then looks up a user name and password associated with the RFID ID in the secure user database that has been set up before login. If the RFID UID is associated with a user and password, that username and password is used to log in to the Mac. If it is a new account, the user account will be created and the user will log in. If the account exists and the password is valid, the user will be logged in with the password and the user keychain is unlocked.
