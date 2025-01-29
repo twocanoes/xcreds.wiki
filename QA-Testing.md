@@ -16,7 +16,7 @@
 
 1. Double click the Azure mobileconfig file and go to macOS preferences > Privacy & Security > Profiles.  Click on the new profile to install it.
 
-1. Restart macOS and sign in using XCreds with the cloud provider user credentials provided separately.  Confirm a macOS user account is created for the Azure user account.
+1. Restart macOS and sign in using XCreds with the cloud provider user credentials provided separately.  Confirm a macOS user account is created for the Azure user account and that the new user is created as a standard user and not an admin user.
 
 1. When signed in to macOS using cloud user credentials, launch XCreds from the Applications folder in Finder.  Confirm the XCreds menubar item is shown and that after a moment it shows a green indicator.
 
