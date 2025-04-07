@@ -85,6 +85,10 @@ See the [Admin Guide preferences section](https://twocanoes.com/knowledge-base/x
 
 When testing unreleased builds of XCreds it is necessary to update Profile Creator with a manifest file that contains information on what is new in XCreds.  To get the manifest file for the current build, install XCreds and find the app file in Finder > Applications.  Control-click the app file and choose `Show Package Contents`.  Go to `Contents > Resources > com.twocanoes.xcreds.plist` and copy this plist file.  After installing and launching Profile Creator, go to Profile Creator settings > Payloads.  Uncheck the two items near the bottom under `Payload Manifests` that says `Automatically check for updates (on launch)` and `Automatically download available updates`.  These must be disabled to allow overriding the manifest file for testing.  Next go to Finder and press Ctrl-Shift-G and enter the following file path: `~/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications`.  Press enter to go to this location and paste the manifest plist file copied from the Applications folder.  The copied file should replace the corresponding file in `~/Library/...`.  Relaunch Profile Creator after updating the manifest plist file.
 
+If using the App Store version of Profile Creator, the manifest path will instead be the following.
+
+`~/Library/Containers/com.github.ProfileCreator/Data/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications/com.twocanoes.xcreds.plist`
+
 ### Create A Profile
 
 In Profile Creator click the plus button to create a new profile and give it a name in the box for display name.  Next a few lines below the box for profile name find `Payload Scope` and select `System`.  Then from the toolbar at the left side find where it says `General 1 Payload` and below this find where there is a row with a checkmark, an Apple logo, and an App Store logo.  Click the App Store logo, then below this scroll to the bottom and find the item named XCreds.  Drag the XCreds item up to just under where is says `General 1 Payload`.
