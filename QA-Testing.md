@@ -34,6 +34,8 @@
 
 1. Remove license from macOS settings > profiles.  Confirm the trial status message is shown again and note the trial time duration it states.  Update the macOS system time to simulate going beyond the expected trial end date. Retest XCreds menubar item refresh and XCreds login window sign in and confirm expected result.  Update the macOS system time and/or install a different license to simulate that the license will be expiring in less than 14 days.  Confirm that the login screen shows the correct number of days until license expiration (accounting for grace period).  Reset macOS time to normal and reinstall XCreds license before proceeding further.
 
+1. To facilitate the testing process, install the config profiles called "show debug" and "Skip setup".  This will enable XCreds verbose logging and skip the Setup Assistant screens shown by macOS when creating new user accounts that are created by XCreds.
+
 ## Troubleshooting
 
 ### Payload Scope
