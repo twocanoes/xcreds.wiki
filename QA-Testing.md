@@ -91,6 +91,10 @@ If using the App Store version of Profile Creator, the manifest path will instea
 
 `~/Library/Containers/com.github.ProfileCreator/Data/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications/com.twocanoes.xcreds.plist`
 
+Note that the manifest should be updated to correctly specify the version number in which new preference keys were introduced, as well as the version in which they were last supported and removed.  
+
+> In ProfileCreator PFM extensions, `pfm_app_max` is the last version where the property was supported, whereas `pfm_deprecated` is the first version on which it was supported no longer.
+
 ### Create A Profile
 
 In Profile Creator click the plus button to create a new profile and give it a name in the box for display name.  Next a few lines below the box for profile name find `Payload Scope` and select `System`.  Then from the toolbar at the left side find where it says `General 1 Payload` and below this find where there is a row with a checkmark, an Apple logo, and an App Store logo.  Click the App Store logo, then below this scroll to the bottom and find the item named XCreds.  Drag the XCreds item up to just under where is says `General 1 Payload`.
