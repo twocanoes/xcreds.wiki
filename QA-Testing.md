@@ -2,7 +2,7 @@
 
 ## Basic Testing
 
-1. Start with a new install of the current release of macOS.  Use [Virtual Buddy](https://www.macupdate.com/app/mac/64005/virtualbuddy) to create a VM for this or a new macOS install on hardware if available.  
+1. Start with a new install of the current release of macOS.  Use [Virtual Buddy](https://www.macupdate.com/app/mac/64005/virtualbuddy) to create a VM for this or a new macOS install on hardware if available.  Make sure that FileVault is turned off and only enable FileVault when indicated for a specific test.
 
 1. Create an admin account on macOS and install the [target build of XCreds](https://github.com/twocanoes/xcreds/releases/tag/prebeta).
 
@@ -35,6 +35,8 @@
 1. Remove license from macOS settings > profiles.  Confirm the trial status message is shown again and note the trial time duration it states.  Update the macOS system time to simulate going beyond the expected trial end date. Retest XCreds menubar item refresh and XCreds login window sign in and confirm expected result.  Update the macOS system time and/or install a different license to simulate that the license will be expiring in less than 14 days.  Confirm that the login screen shows the correct number of days until license expiration (accounting for grace period).  Reset macOS time to normal and reinstall XCreds license before proceeding further.
 
 1. To facilitate the testing process, install the config profiles called "show debug" and "Skip setup".  This will enable XCreds verbose logging and skip the Setup Assistant screens shown by macOS when creating new user accounts that are created by XCreds.
+
+Repeat basic testing for the prior major version of macOS.  For all other testing, use the current macOS release.  Then where indicated perform certain tests on both the current and prior macOS version.  
 
 ## Troubleshooting
 
