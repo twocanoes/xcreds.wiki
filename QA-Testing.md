@@ -14,7 +14,7 @@
 
 1. Open the example Azure mobileconfig file in a text editor and find the section for `clientID`.  Replace the [redacted] value for `clientID` with the current value for the test Azure account.  This value should either be provided for testing or can be found from Azure Portal (See [Azure section](#azure-user-account-management) below). Repeat the same for the Okta mobileconfig file.
 
-1. Double click the Azure mobileconfig file and go to macOS preferences > Privacy & Security > Profiles.  Click on the new profile to install it.
+1. Double click the Azure mobileconfig file and go to macOS preferences > General > Device Management.  Click on the new profile to install it.
 
 1. Restart macOS and sign in using XCreds with the cloud provider user credentials provided separately.  Confirm a macOS user account is created for the Azure user account and that the new user is created as a standard user and not an admin user.
 
