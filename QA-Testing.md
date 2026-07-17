@@ -36,6 +36,8 @@
 
 1. To facilitate the testing process, install the config profiles called "show debug" and "Skip setup".  This will enable XCreds verbose logging and skip the Setup Assistant screens shown by macOS when creating new user accounts that are created by XCreds.
 
+1. While signed into macOS as an Azure user, reset the user's password in the identity provider cloud console.  Quit and relaunch the XCreds menubar app.  Confirm that XCreds immediately prompts to sign in and that the menubar app only shows a green check once the sign in request is successful.  Then launch the Keychain app and confirm that it accepts the current expected password.  
+
 Repeat basic testing for the prior major version of macOS.  For all other testing, use the current macOS release.  Then where indicated perform certain tests on both the current and prior macOS version.  
 
 ## Troubleshooting
