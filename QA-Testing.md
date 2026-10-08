@@ -79,10 +79,10 @@ If a testing scenario results in an error rendering the login screen, or configu
 Note: after doing this and logging in it will be necessary to rename the `com.twocanoes.xcreds-overlay.plist` file back to the original name in order to restore showing the XCreds sign-in screen.  Then log out and wait until there is a button shown in the lower left corner to return to XCreds cloud login screen.
 
 ```
-mv /Volumes/Macintosh \HD/var/db/auth.db /Volumes/Macintosh \HD/var/db/auth.db.aside
+mv /Volumes/Macintosh \HD/var/db/auth.db /Volumes/Macintosh\ HD/var/db/auth.db.aside
 ```
 ```
-mv /Volumes/Macintosh \HD/Library/LaunchAgents/com.twocanoes.xcreds-overlay.plist /Volumes/Macintosh \HD/Library/LaunchAgents/com.twocanoes.xcreds-overlay.plist.aside
+mv /Volumes/Macintosh\ HD/Library/LaunchAgents/com.twocanoes.xcreds-overlay.plist /Volumes/Macintosh \HD/Library/LaunchAgents/com.twocanoes.xcreds-overlay.plist.aside
 ```
 
 ## Advanced Settings Testing
